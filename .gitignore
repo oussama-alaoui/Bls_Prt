@@ -1,2 +1,25 @@
-/node_modules
+# dependencies
+node_modules/
+
+# environment / secrets
 .env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# build output
+dist/
+build/
+
+# automation output / media (not source)
+*Result*
+RabatShengen
+*.wav
